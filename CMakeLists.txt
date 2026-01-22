@@ -14,11 +14,17 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(glfw)
 
+FetchContent_Declare(
+    glad
+    URL https://github.com/Dav1dde/glad/archive/refs/tags/v0.1.36.zip
+)
+FetchContent_MakeAvailable(glad)
+
 find_package(OpenGL REQUIRED)
 
 add_executable(MyGame main.cpp)
 
-target_link_libraries(MyGame PRIVATE glfw OpenGL::GL)
+target_link_libraries(MyGame PRIVATE glfw glad OpenGL::GL)
 
 if(WIN32)
     set(CMAKE_EXE_LINKER_FLAGS "-static -static-libgcc -static-libstdc++")
