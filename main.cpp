@@ -64,7 +64,7 @@ int main() {
     float vertices[] = {
         -0.5f, -0.5f, 0.0f,
         0.5f, -0.5f, 0.0f,
-        0.0f, 0.5f, 0.0f
+        1.0f, 0.5f, 0.0f
     };
 
     unsigned int VAO, VBO;
@@ -84,7 +84,7 @@ int main() {
 
 
     while(!glfwWindowShouldClose(window)){
-        glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
+        glClearColor(0.5f, 0.3f, 0.3f, 1.0f);
         glClear(GL_COLOR_BUFFER_BIT);
 
         glUseProgram(shaderProgram);
